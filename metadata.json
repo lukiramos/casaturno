@@ -1,0 +1,8 @@
+{
+  "name": "Casa Interactiva 3D",
+  "description": "Explora una casa en 3D usando tu teclado y ratón. Construido con React Three Fiber.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
